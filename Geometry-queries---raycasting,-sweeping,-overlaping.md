@@ -71,4 +71,5 @@ Always depends on result which you gain from query not visualizing methods. They
 
 ERRORS (Queries in unity are not perfect)
 ... 
+Some sweeps don't detect some kinds of colliders like edgeColliders2D, polygon2D and CompositeColliders2D.
 
