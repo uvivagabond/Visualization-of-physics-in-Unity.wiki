@@ -1,0 +1,2 @@
+![alt tag](https://github.com/uvivagabond/Visualization-of-physics-in-Unity/blob/master/Wiki/Other%20methods/physics3d%20closestpoint%20closestpointonBounds.png)
+![alt tag](https://github.com/uvivagabond/Visualization-of-physics-in-Unity/blob/master/Wiki/Other%20methods/physics3d%20computepenetration.png)
