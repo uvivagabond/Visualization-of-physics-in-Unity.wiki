@@ -1,1 +1,1 @@
-Welcome to the Visualization-of-physics-in-Unity wiki!
+Check info about all methods which you can use.
