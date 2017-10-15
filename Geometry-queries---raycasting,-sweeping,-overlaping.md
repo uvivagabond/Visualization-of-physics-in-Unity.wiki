@@ -64,4 +64,11 @@ Also I created simpler version were define again query. So result in drawing met
 ![alt tag](https://github.com/uvivagabond/Visualization-of-physics-in-Unity/blob/master/Wiki/Queries%20basic/version1.png)
 
 
+SECOND IMPORTANT NOTE:
+Always depends on result which you gain from query not visualizing methods. They could have errors (mostly in case of weird scales and rotation like minus values).
+
+
+
+ERRORS (Queries in unity are not perfect)
+... 
 
