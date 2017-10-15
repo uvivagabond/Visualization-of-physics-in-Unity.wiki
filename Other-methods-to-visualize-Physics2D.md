@@ -1,0 +1,2 @@
+![alt tag](https://github.com/uvivagabond/Visualization-of-physics-in-Unity/blob/master/Wiki/Other%20methods/physics2D%20VisualizeNormalAngle.png)
+![alt tag](https://github.com/uvivagabond/Visualization-of-physics-in-Unity/blob/master/Wiki/Other%20methods/physics2D%20center.png)
