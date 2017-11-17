@@ -6,6 +6,7 @@ Easiest and most intuive way is to show rotation of Vector3.right.(But we take o
 
 
 On this site we have visualization starting in Vector3.right.
+
 http://quaternions.online/
 
 I visualized methods from Quaternion structure:
