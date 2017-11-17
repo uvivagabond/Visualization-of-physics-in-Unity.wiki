@@ -16,7 +16,7 @@ http://quaternions.online/
 
 
 I visualized methods from Quaternion structure:
-![](https://github.com/uvivagabond/Visualization-of-physics-in-Unity/blob/master/Wiki/Quaternions/Quaternionwiki1.png)
+![](https://github.com/uvivagabond/Visualization-of-physics-in-Unity/blob/master/Wiki/Quaternions/Quaternion%20wiki1.png)
 
 What you should know?
 
